@@ -1,0 +1,19 @@
+[package]
+name = "trimtab-ui-kit"
+description = "Design system Apple HIG 0-CDN (Noir/Blanc/Or/Violet), en-têtes CSP durcis et ETag SHA-256 pour l'écosystème Trimtab"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+hex.workspace = true
+sha2.workspace = true
+
+[lints]
+workspace = true

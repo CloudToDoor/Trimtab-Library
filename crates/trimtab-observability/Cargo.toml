@@ -1,0 +1,21 @@
+[package]
+name = "trimtab-observability"
+description = "Observabilité sobre Prometheus 0.0.4, sondes santé structurées et tracing pour l'écosystème Trimtab"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+serde.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+trimtab-core.workspace = true
+
+[lints]
+workspace = true

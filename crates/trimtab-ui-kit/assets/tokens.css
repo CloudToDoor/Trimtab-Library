@@ -1,0 +1,103 @@
+/* ============================================================================
+   Trimtab UI Kit — Design Tokens « Noir, Blanc, Or, Violet »
+   Apple HIG • fluide • pro • sobre • contrasté — Zéro CDN • @layer canonique
+   ============================================================================ */
+@layer reset, tokens, base, components, views, utilities;
+
+@layer tokens {
+  :root {
+    color-scheme: dark;
+
+    --gold-200: #f6e3a8;
+    --gold-400: #e2bc63;
+    --gold-500: #c9a043;
+    --gold-700: #7d5f17;
+    --violet-200: #ddd6fe;
+    --violet-400: #a78bfa;
+    --violet-500: #8b5cf6;
+    --violet-700: #5b2fd6;
+
+    --bg: #000000;
+    --bg-ambient:
+      radial-gradient(60% 40% at 12% -8%, rgba(226, 188, 99, .085), transparent 70%),
+      radial-gradient(55% 42% at 92% -10%, rgba(139, 92, 246, .14), transparent 72%);
+    --bg2: #0a0a0c;
+    --panel: rgba(18, 18, 21, .78);
+    --panel-solid: #111114;
+    --panel2: #1a1a1e;
+    --panel-hover: #222227;
+    --line: rgba(255, 255, 255, .075);
+    --line2: rgba(255, 255, 255, .15);
+    --specular: inset 0 1px 0 rgba(255, 255, 255, .055);
+
+    --text: #fafafa;
+    --muted: #a3a3ab;
+    --soft: #8f8f98;
+
+    --accent: #b49cff;
+    --accent-hover: #c8b6ff;
+    --accent-fill: #6d4aff;
+    --accent-fill-hover: #7c5cff;
+    --on-accent: #ffffff;
+    --accent-bg: rgba(139, 92, 246, .16);
+    --focus: var(--violet-200);
+
+    --gold: var(--gold-400);
+    --gold-bg: rgba(226, 188, 99, .12);
+    --gold-line: rgba(226, 188, 99, .34);
+
+    --ok: #32d74b;
+    --ok-bg: rgba(50, 215, 75, .13);
+    --warn: #ffb340;
+    --warn-bg: rgba(255, 179, 64, .14);
+    --danger: #ff5c55;
+    --danger-bg: rgba(255, 92, 85, .14);
+
+    --r-lg: 16px;
+    --r: 12px;
+    --r-sm: 9px;
+    --r-pill: 999px;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+    --mono: "SF Mono", ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace;
+  }
+
+  [data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f7f8;
+    --bg-ambient:
+      radial-gradient(60% 40% at 10% -10%, rgba(201, 160, 67, .10), transparent 70%),
+      radial-gradient(55% 40% at 92% -12%, rgba(109, 74, 255, .09), transparent 72%);
+    --bg2: #f0f0f3;
+    --panel: rgba(255, 255, 255, .94);
+    --panel-solid: #ffffff;
+    --panel2: #f3f3f6;
+    --panel-hover: #ebebef;
+    --line: rgba(0, 0, 0, .08);
+    --line2: rgba(0, 0, 0, .16);
+    --specular: inset 0 1px 0 rgba(255, 255, 255, .95);
+
+    --text: #0a0a0b;
+    --muted: #55555c;
+    --soft: #6a6a72;
+
+    --accent: #5b2fd6;
+    --accent-hover: #4a22bd;
+    --accent-fill: #5b2fd6;
+    --accent-fill-hover: #4a22bd;
+    --accent-bg: rgba(91, 47, 214, .09);
+    --focus: var(--violet-700);
+
+    --gold: var(--gold-700);
+    --gold-bg: rgba(201, 160, 67, .13);
+    --gold-line: rgba(160, 122, 30, .38);
+
+    --ok: #1f7a35;
+    --ok-bg: rgba(52, 199, 89, .13);
+    --warn: #a14a00;
+    --warn-bg: rgba(255, 149, 0, .13);
+    --danger: #c8001a;
+    --danger-bg: rgba(255, 59, 48, .10);
+  }
+}

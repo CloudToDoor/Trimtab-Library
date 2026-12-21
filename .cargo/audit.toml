@@ -1,0 +1,5 @@
+# Configuration de `cargo audit` (exécuté par la CI, job « Audit des dépendances »).
+# Zéro exception active : toute alerte RustSec bloque la CI.
+
+[advisories]
+ignore = []

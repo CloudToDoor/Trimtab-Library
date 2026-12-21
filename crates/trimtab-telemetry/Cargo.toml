@@ -1,0 +1,20 @@
+[package]
+name = "trimtab-telemetry"
+description = "Télémétrie opérationnelle locale, bornée, opt-in et purgée de tout secret pour l'écosystème Trimtab"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+trimtab-core.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,30 @@
+[package]
+name = "trimtab-auth"
+description = "Authentification OIDC/JWKS Zero Trust et séparation stricte des rôles human/agent/viewer pour l'écosystème Trimtab"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+jsonwebtoken.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
+base64.workspace = true
+ring.workspace = true
+trimtab-core.workspace = true
+
+[lints]
+workspace = true
