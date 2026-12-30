@@ -1708,7 +1708,7 @@ dependencies = [
 
 [[package]]
 name = "trimtab-auth"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -1725,7 +1725,7 @@ dependencies = [
 
 [[package]]
 name = "trimtab-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "getrandom 0.4.4",
  "hmac",
@@ -1738,7 +1738,7 @@ dependencies = [
 
 [[package]]
 name = "trimtab-observability"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "tracing",
@@ -1748,7 +1748,7 @@ dependencies = [
 
 [[package]]
 name = "trimtab-telemetry"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -1757,7 +1757,7 @@ dependencies = [
 
 [[package]]
 name = "trimtab-ui-kit"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "hex",
  "sha2",

@@ -9,9 +9,9 @@ members = [
 resolver = "2"
 
 [workspace.package]
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-rust-version = "1.85"
+rust-version = "1.89"
 authors = ["Thibaut CHOPPY <https://cloudtodoor.fr>"]
 license = "Apache-2.0 OR MIT"
 repository = "https://github.com/CloudToDoor/Trimtab-Library"
@@ -41,7 +41,7 @@ ring = "0.17"
 tempfile = "3"
 
 # Crate socle interne du workspace
-trimtab-core = { version = "0.1.0", path = "crates/trimtab-core" }
+trimtab-core = { version = "0.2.0", path = "crates/trimtab-core" }
 
 # Norme Rust stricte (D015 / D026) : zéro unsafe, zéro warning, zéro panic hors tests.
 [workspace.lints.rust]
