@@ -1,7 +1,7 @@
 # Trimtab-Library
 
 <p>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.1.0-8B5CF6?style=flat-square&labelColor=0B0B0D" alt="Version v0.1.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.2.0-8B5CF6?style=flat-square&labelColor=0B0B0D" alt="Version v0.2.0"></a>
   <a href="https://github.com/CloudToDoor/Trimtab-Library/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/CloudToDoor/Trimtab-Library/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0B0B0D" alt="État de la CI"></a>
   <img src="https://img.shields.io/badge/Rust-unsafe%20interdit-E2BC63?style=flat-square&logo=rust&logoColor=white&labelColor=0B0B0D" alt="Rust, unsafe interdit">
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/licence-Apache--2.0%20OR%20MIT-E2BC63?style=flat-square&labelColor=0B0B0D" alt="Apache-2.0 OR MIT"></a>
@@ -15,7 +15,7 @@
 | Crate | Rôle | Points clés |
 |---|---|---|
 | [`trimtab-core`](crates/trimtab-core) | Primitives communes Zero Trust | Secrets `<VAR>_FILE` prioritaires (`SecretString` masqué en `Debug`/`Display`), comparaison temps constant `ct_eq` (HMAC-SHA256 + `getrandom`), masquage défensif `redact_secrets`, validation stricte de slugs anti-traversal, horodatage UTC `jiff`, `HealthState` & `ModuleProfile` |
-| [`trimtab-auth`](crates/trimtab-auth) | Authentification OIDC/JWKS & RBAC | Vérificateur `OidcVerifier` (100 % Rust pur `rust_crypto`, découverte `.well-known` sans redirection, cache JWKS TTL + rotation, liste blanche asymétrique `RS*/PS*/ES*/EdDSA`), rôles stricts `human` / `agent` / `viewer` (lecture seule moindre privilège), scoping de session OIDC `{sub}:{sid}` |
+| [`trimtab-auth`](crates/trimtab-auth) | Authentification OIDC/JWKS & RBAC | Vérificateur `OidcVerifier` (100 % Rust pur `rust_crypto`, découverte `.well-known` sans redirection, cache JWKS TTL + rotation, liste blanche asymétrique `RS*/PS*/ES*/EdDSA`, mode *fail-closed* `OidcError::MissingRole`, claims Zitadel qualifiés + secours `userinfo` TTL 30 s), rôles `human > agent > viewer`, scoping de session OIDC `{sub}:{sid}` |
 | [`trimtab-observability`](crates/trimtab-observability) | Observabilité & santé | Encodeur Prometheus `text/plain; version=0.0.4` sans dépendance lourde, échappement de labels, `HealthReport` / `ComponentHealth` normalisés, `init_tracing` |
 | [`trimtab-telemetry`](crates/trimtab-telemetry) | Télémétrie locale opt-in | Tampon circulaire borné `EventRing` (zéro croissance mémoire non bornée, zéro appel réseau sortant), masquage automatique des secrets avant rétention, export NDJSON |
 | [`trimtab-ui-kit`](crates/trimtab-ui-kit) | Socle UI Apple HIG 0-CDN | Design tokens CSS Noir/Blanc/Or/Violet (sombre & clair), composants de base accessibles, en-têtes CSP durcis (`SECURITY_HEADERS`), ETag SHA-256 déterministe |
