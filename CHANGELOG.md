@@ -2,6 +2,17 @@
 
 Toutes les évolutions notables de **Trimtab-Library** sont consignées ici.
 
+## [0.3.0] — 2027-01-02
+
+### Ajouté — Nouveau crate `trimtab-retrieval` (Context Engineering & Retrieval v2, D029)
+- **`trimtab-retrieval` (`crates/trimtab-retrieval/`, `Apache-2.0 OR MIT`, `#![forbid(unsafe_code)]`, 0 nouvelle dépendance)** :
+  - **`frontmatter`** : parseur YAML minimal zéro-dépendance (`type`, `status`, `updated`, `updated_at`, `decision`, `supersedes`, `superseded_by`, `tags`) et calcul déterministe du poids d'autorité documentaire (`compute_authority_weight`).
+  - **`chunker`** : découpage Markdown par sections avec sous-chunks glissants sans perte (`max_chars`, `overlap_chars`), respect des blocs de code clôturés, conservation des bornes `start_line..=end_line` et de la hiérarchie `section_path`.
+  - **`tokenizer`** : tokeniseur d'identifiants techniques (`snake_case`, `camelCase`, `P-017`, `D027`, `TRIMTAB_*`) et constructeur de requêtes `FTS5 MATCH` sûr (`build_fts5_match_query`).
+  - **`rrf`** : fusion déterministe *Reciprocal Rank Fusion* (`reciprocal_rank_fusion`) lexical (BM25/FTS5) + vectoriel (cosinus) avec pondération d'autorité.
+  - **`evidence`** : modèle canonique de preuve/citation (`EvidenceCitation::canonical_sha256`) signable en PQC hybride et structure `KnowledgeTimeline` / `TimelineStep`.
+  - **`eval`** : métriques d'évaluation retrieval (`evaluate_ranking`, `aggregate_eval_metrics` : `Recall@k`, `MRR`, `NDCG@k`, `forbidden_hit_rate`).
+
 ## [0.2.0] — 2026-12-30
 
 ### Sécurité & Ajouté — Durcissement OIDC *fail-closed* & support Machine User Zitadel

@@ -1,0 +1,20 @@
+[package]
+name = "trimtab-retrieval"
+description = "Moteur sobre de Context Engineering & Retrieval v2 pour Trimtab (chunking Markdown sans perte, frontmatter & autorité, tokenisation FTS5, fusion RRF, citations vérifiables et métriques d'évaluation)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords = ["trimtab", "retrieval", "rrf", "fts5", "markdown"]
+categories = ["text-processing", "algorithms", "development-tools"]
+
+[dependencies]
+hex.workspace = true
+serde.workspace = true
+sha2.workspace = true
+
+[lints]
+workspace = true
