@@ -6,7 +6,6 @@
   <img src="https://img.shields.io/badge/Rust-unsafe%20interdit-E2BC63?style=flat-square&logo=rust&logoColor=white&labelColor=0B0B0D" alt="Rust, unsafe interdit">
   <img src="https://img.shields.io/badge/crates-6%20modules%20purs%20Rust-8B5CF6?style=flat-square&labelColor=0B0B0D" alt="6 crates purs Rust">
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/licence-Apache--2.0%20OR%20MIT-E2BC63?style=flat-square&labelColor=0B0B0D" alt="Apache-2.0 OR MIT"></a>
-  <a href="https://cloudtodoor.fr"><img src="https://img.shields.io/badge/par-CloudToDoor.fr-FFFFFF?style=flat-square&labelColor=0B0B0D" alt="Par CloudToDoor"></a>
 </p>
 
 > **Socle technique Rust commun, sobre et Zero Trust** de la famille **Trimtab** — conçu selon le principe **« Write Once, Run in Both »** pour éliminer toute duplication entre [`Trimtab-Community`](https://github.com/CloudToDoor/Trimtab-Community), `Trimtab-Enterprise` et `Trimtab-Bridge`, et publié sous double licence permissive **`Apache-2.0 OR MIT`**.
@@ -128,5 +127,5 @@ Ce dépôt est publié sous double licence permissive, au choix de l'utilisateur
 - **Apache License, Version 2.0** ([`LICENSE-APACHE`](LICENSE-APACHE))
 - **MIT License** ([`LICENSE-MIT`](LICENSE-MIT))
 
-Conçu et maintenu par **[Thibaut CHOPPY](https://github.com/ThibautChoppy)** dans le cadre de **[CloudToDoor](https://cloudtodoor.fr)**.
+Développé au sein de l'organisation **CloudToDoor**.
 Pour signaler une vulnérabilité de sécurité, consultez [`SECURITY.md`](SECURITY.md) (ne pas ouvrir d'issue publique).
